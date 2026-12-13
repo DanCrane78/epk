@@ -1,3 +1,9 @@
+# Moved
+
+The press kit now lives at **https://massivecranes.com/epk/** and is edited in the `dancrane78/dancrane78.github.io` repo (`epk/`, with dates and releases from `data/releases.js`). This repo is kept only so old links to dancrane78.github.io/epk/ send people to the new address. Don't edit the files here.
+
+---
+
 # Dan Crane: EPK
 
 One-page press kit for **stay home.** (out 2.2.27). Plain HTML, CSS and a little JS. No build step, no paid services.
